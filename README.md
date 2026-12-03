@@ -62,7 +62,7 @@ On an Ubuntu 24.04 VM you own (full walkthrough in [`docs/vm_setup_and_remediati
 
 ```bash
 sudo apt-get install -y git python3 python3-openpyxl lynis openssh-server
-git clone https://github.com/RookwoodRan/itgc-testing-workbook.git && cd itgc-testing-workbook
+git clone https://github.com/RookwoodRan/ai-itgc-assurance.git && cd ai-itgc-assurance
 sudo ./automation/run_all.sh          # baseline: raw evidence + workbook update
 # remediate per docs/, then:
 sudo ./automation/run_all.sh          # retest

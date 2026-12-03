@@ -1,0 +1,69 @@
+{
+  "control_id": "ITGC-PM-01",
+  "control_name": "Security patches applied (Lynis + package manager corroboration)",
+  "run_at_utc": "2026-12-03T17:47:24+00:00",
+  "mode": "live",
+  "host": {
+    "hostname": "itgc",
+    "kernel": "6.8.0-151-generic",
+    "os": "Ubuntu 24.04.5 LTS",
+    "lynis_hostname": "itgc",
+    "lynis_os": "Ubuntu"
+  },
+  "lynis_version": "3.0.9",
+  "pass_rule": "PM-01a, PM-01b and PM-01c must all pass.",
+  "checks_total": 3,
+  "checks_failed": 0,
+  "result": "PASS",
+  "checks": [
+    {
+      "check_id": "PM-01a",
+      "title": "Lynis raised no PKGS-7392 vulnerable-package warning",
+      "expected": "0 warnings",
+      "actual": "0 warning(s)",
+      "result": "PASS",
+      "detail": []
+    },
+    {
+      "check_id": "PM-01b",
+      "title": "Lynis report lists no vulnerable packages",
+      "expected": "0 packages",
+      "actual": "0 package(s)",
+      "result": "PASS",
+      "detail": []
+    },
+    {
+      "check_id": "PM-01c",
+      "title": "Package manager shows no pending security upgrades",
+      "expected": "0 packages",
+      "actual": "0 package(s)",
+      "result": "PASS",
+      "detail": []
+    }
+  ],
+  "kpi": {
+    "hardening_index": 67,
+    "hardening_index_target": 70,
+    "meets_target": false,
+    "lynis_warnings_total": 1,
+    "lynis_suggestions_total": 41
+  },
+  "evidence_files": [
+    {
+      "file": "apt_upgradable_raw.txt",
+      "sha256": "af5133bdbf1a8c3fdb733c4fe5bdd4733e046a7b2958780c610ffa63e77c472e"
+    },
+    {
+      "file": "lynis-report.dat",
+      "sha256": "fcfea9057187bb34ad7b95cad398edf0330187c85ce71c08697291fa670c5612"
+    },
+    {
+      "file": "lynis.log",
+      "sha256": "03864e674a303c9727729a8872efc3edf2c3a73cd3ddfa7db741e7d161c9101b"
+    },
+    {
+      "file": "lynis_console_raw.txt",
+      "sha256": "f9b473be7a6fd4a01306e14d65ac6cfefeb6f05b9ca07ca95e89bce85ed59a96"
+    }
+  ]
+}
