@@ -1,0 +1,127 @@
+{
+  "control_id": "ITGC-AC-04",
+  "control_name": "Server authentication hardening (CIS-aligned SSH and password aging)",
+  "run_at_utc": "2026-12-03T15:49:52+00:00",
+  "mode": "live",
+  "host": {
+    "hostname": "itgc",
+    "kernel": "6.8.0-147-generic",
+    "os": "Ubuntu 24.04.5 LTS"
+  },
+  "pass_rule": "All checks must pass; any failed check fails the control.",
+  "checks_total": 12,
+  "checks_failed": 8,
+  "result": "FAIL",
+  "checks": [
+    {
+      "check_id": "SSH-01",
+      "title": "SSH root login is disabled",
+      "setting": "permitrootlogin",
+      "expected": "no",
+      "actual": "without-password",
+      "result": "FAIL"
+    },
+    {
+      "check_id": "SSH-02",
+      "title": "SSH empty passwords are not permitted",
+      "setting": "permitemptypasswords",
+      "expected": "no",
+      "actual": "no",
+      "result": "PASS"
+    },
+    {
+      "check_id": "SSH-03",
+      "title": "SSH MaxAuthTries is 4 or less",
+      "setting": "maxauthtries",
+      "expected": "<= 4",
+      "actual": "6",
+      "result": "FAIL"
+    },
+    {
+      "check_id": "SSH-04",
+      "title": "SSH LoginGraceTime is 1 to 60 seconds",
+      "setting": "logingracetime",
+      "expected": "1-60",
+      "actual": "120",
+      "result": "FAIL"
+    },
+    {
+      "check_id": "SSH-05",
+      "title": "SSH X11 forwarding is disabled",
+      "setting": "x11forwarding",
+      "expected": "no",
+      "actual": "yes",
+      "result": "FAIL"
+    },
+    {
+      "check_id": "SSH-06",
+      "title": "SSH IgnoreRhosts is enabled",
+      "setting": "ignorerhosts",
+      "expected": "yes",
+      "actual": "yes",
+      "result": "PASS"
+    },
+    {
+      "check_id": "SSH-07",
+      "title": "SSH host-based authentication is disabled",
+      "setting": "hostbasedauthentication",
+      "expected": "no",
+      "actual": "no",
+      "result": "PASS"
+    },
+    {
+      "check_id": "SSH-08",
+      "title": "SSH LogLevel is INFO or VERBOSE",
+      "setting": "loglevel",
+      "expected": "INFO or VERBOSE",
+      "actual": "INFO",
+      "result": "PASS"
+    },
+    {
+      "check_id": "SSH-09",
+      "title": "SSH idle timeout is configured",
+      "setting": "clientaliveinterval",
+      "expected": "1-900 seconds",
+      "actual": "0",
+      "result": "FAIL"
+    },
+    {
+      "check_id": "SSH-10",
+      "title": "sshd_config is not writable or readable by group/other",
+      "setting": "sshd_config_mode",
+      "expected": "600 or stricter",
+      "actual": "644",
+      "result": "FAIL"
+    },
+    {
+      "check_id": "PWD-01",
+      "title": "Password maximum age is 365 days or less",
+      "setting": "PASS_MAX_DAYS",
+      "expected": "<= 365",
+      "actual": "99999",
+      "result": "FAIL"
+    },
+    {
+      "check_id": "PWD-02",
+      "title": "Password minimum age is 1 day or more",
+      "setting": "PASS_MIN_DAYS",
+      "expected": ">= 1",
+      "actual": "0",
+      "result": "FAIL"
+    }
+  ],
+  "evidence_files": [
+    {
+      "file": "login_defs_raw.txt",
+      "sha256": "26091fa084e8b4184c22cd877baae611427832fa5c03b668649c3bb168d8f1e2"
+    },
+    {
+      "file": "sshd_T_raw.txt",
+      "sha256": "6ceb4dfb46260255e8d5fb7204e624f60112ebc1a225b84664bebb77f09947c1"
+    },
+    {
+      "file": "sshd_config_stat_raw.txt",
+      "sha256": "2c91492d9e49dd5664879aef6f5242eac115b977d1a522fd6ee6ebef9f083658"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+review_id,quarter,quarter_end,scope,reviewer,completed_on,accounts_reviewed,removals_requested,removals_completed_on,signoff_evidence
+PAR-2026-Q1,2026-Q1,2026-03-31,"All admin/root accounts: payments-core, ledger-db, aws-prod",it.director,2026-04-09,29,0,,PAR-2026-Q1-signed.pdf
+PAR-2026-Q2,2026-Q2,2026-06-30,"All admin/root accounts: payments-core, ledger-db, aws-prod",it.director,2026-07-09,38,0,,PAR-2026-Q2-signed.pdf
+PAR-2026-Q3,2026-Q3,2026-09-30,"All admin/root accounts: payments-core, ledger-db, aws-prod",it.director,2026-10-12,39,1,2026-10-14,PAR-2026-Q3-signed.pdf

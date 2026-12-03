@@ -1,0 +1,10 @@
+date,account,successful_logins,failed_logins,source
+2026-01-22,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-23,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-24,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-25,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-26,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-27,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-28,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-29,e1120@solidianpay.example,0,0,okta-sso system log export
+2026-01-30,e1120@solidianpay.example,0,0,okta-sso system log export

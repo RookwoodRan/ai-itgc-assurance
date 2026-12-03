@@ -1,0 +1,4 @@
+# command: apt list --upgradable
+binutils-common/noble-updates,noble-security 2.42-4ubuntu2.11 amd64 [upgradable from: 2.42-4ubuntu2.10]
+binutils-x86-64-linux-gnu/noble-updates,noble-security 2.42-4ubuntu2.11 amd64 [upgradable from: 2.42-4ubuntu2.10]
+binutils/noble-updates,noble-security 2.42-4ubuntu2.11 amd64 [upgradable from: 2.42-4ubuntu2.10]

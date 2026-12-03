@@ -1,0 +1,7 @@
+lynis_version=3.0.9
+os_name=Ubuntu
+hardening_index=57
+warning[]=PKGS-7392|Found one or more vulnerable packages.|-|-|
+vulnerable_package[]=binutils
+vulnerable_package[]=binutils-common
+vulnerable_package[]=binutils-x86-64-linux-gnu

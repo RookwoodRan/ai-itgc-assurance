@@ -1,0 +1,30 @@
+principal,team,role,granted_on,last_reviewed
+sre.01,Site Reliability,prod-deployer,2025-11-04,2026-07-08
+sre.02,Site Reliability,prod-deployer,2025-11-04,2026-07-08
+sre.03,Site Reliability,prod-deployer,2025-11-04,2026-07-08
+release.bot,CI/CD service account,prod-deployer,2025-11-04,2026-07-08
+dev.001,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.002,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.003,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.004,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.005,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.006,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.007,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.008,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.009,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.010,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.011,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.012,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.013,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.014,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.015,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.016,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.017,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.018,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.019,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.020,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.021,Engineering - Developer,read-only,2025-11-04,2026-07-08
+dev.022,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.023,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.024,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08
+dev.025,Engineering - Developer,staging-deployer,2025-11-04,2026-07-08

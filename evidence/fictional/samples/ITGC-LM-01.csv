@@ -1,0 +1,11 @@
+review_id,week_ending,reviewed_on,reviewer,anomalies_found,escalation_ticket,siem_report
+LR-2026-W01,2026-01-04,2026-01-05,secops.01,0,,siem-weekly-2026-01-04.pdf
+LR-2026-W09,2026-03-01,2026-03-03,secops.01,0,,siem-weekly-2026-03-01.pdf
+LR-2026-W10,2026-03-08,2026-03-10,secops.01,0,,siem-weekly-2026-03-08.pdf
+LR-2026-W11,2026-03-15,2026-03-17,secops.01,0,,siem-weekly-2026-03-15.pdf
+LR-2026-W16,2026-04-19,2026-04-20,secops.01,0,,siem-weekly-2026-04-19.pdf
+LR-2026-W20,2026-05-17,2026-05-20,secops.02,0,,siem-weekly-2026-05-17.pdf
+LR-2026-W33,2026-08-16,2026-08-17,secops.01,0,,siem-weekly-2026-08-16.pdf
+LR-2026-W34,2026-08-23,2026-08-24,secops.02,0,,siem-weekly-2026-08-23.pdf
+LR-2026-W35,2026-08-30,2026-09-02,secops.01,2,SEC-3035,siem-weekly-2026-08-30.pdf
+LR-2026-W37,2026-09-13,2026-09-16,secops.02,2,SEC-3037,siem-weekly-2026-09-13.pdf

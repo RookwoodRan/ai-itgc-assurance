@@ -1,0 +1,13 @@
+discovery_id,source,calling_service,first_seen,last_seen,mapped_ai_id
+DSC-01,egress proxy: LLM Vendor A API,dispute-assist-svc,2026-02-17,2026-09-30,AI-001
+DSC-02,secrets manager: LLM API key,dispute-assist-svc,2026-02-12,2026-09-30,AI-001
+DSC-03,egress proxy: LLM Vendor A API,fraud-triage-agent,2026-04-09,2026-09-30,AI-002
+DSC-04,IdP: agent service identity,fraud-triage-agent,2026-04-07,2026-09-30,AI-002
+DSC-05,egress proxy: LLM Vendor B API,onboarding-svc,2026-03-11,2026-09-29,AI-003
+DSC-06,SSO app catalog: coding assistant,engineering (112 users),2026-01-26,2026-09-30,AI-004
+DSC-07,egress proxy: LLM Vendor B API,policy-qa-svc,2026-05-19,2026-09-30,AI-005
+DSC-08,SSO app catalog: conferencing AI notes,all staff,2026-03-02,2026-09-30,AI-006
+DSC-09,ML platform: model endpoint,finance-forecast,2026-01-21,2026-09-28,AI-007
+DSC-10,secrets manager: LLM API key,fraud-triage-agent,2026-04-07,2026-09-30,AI-002
+DSC-11,SSO app catalog: AI email-drafting browser extension,sales (14 users),2026-06-23,2026-09-30,
+DSC-12,egress proxy: LLM Vendor A API,dispute-assist-svc (staging),2026-02-15,2026-09-30,AI-001

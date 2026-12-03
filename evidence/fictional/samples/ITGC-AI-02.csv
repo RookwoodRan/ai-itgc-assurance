@@ -1,0 +1,13 @@
+credential_id,ai_id,identity_type,owner,scopes,stored_in,last_rotated
+NHI-01,AI-001,API key,support.lead,llm-vendor-a:inference,secrets-manager,2026-09-15
+NHI-02,AI-001,Service account,support.lead,tickets:read; drafts:write,secrets-manager,2026-10-02
+NHI-03,AI-002,Agent identity,riskops.lead,transactions:read; holds:propose,secrets-manager,2026-09-20
+NHI-04,AI-002,API key,riskops.lead,llm-vendor-a:inference,secrets-manager,2026-09-20
+NHI-05,AI-002,Service account,riskops.lead,case-mgmt:read; case-notes:write,secrets-manager,2026-10-11
+NHI-06,AI-003,API key,onboarding.lead,llm-vendor-b:inference,secrets-manager,2026-09-08
+NHI-07,AI-003,Service account,onboarding.lead,kyb-docs:read,secrets-manager,2026-09-08
+NHI-08,AI-005,API key,grc.lead,llm-vendor-b:inference,secrets-manager,2026-10-20
+NHI-09,AI-005,Service account,grc.lead,policy-library:read,secrets-manager,2026-10-20
+NHI-10,AI-007,Service account,finance.lead,ledger-analytics:read,secrets-manager,2026-09-29
+NHI-11,AI-007,Model endpoint key,finance.lead,forecast-endpoint:invoke,secrets-manager,2026-09-29
+NHI-12,AI-004,SSO app grant,eng.director,repos:read (org-scoped),IdP,2026-11-03

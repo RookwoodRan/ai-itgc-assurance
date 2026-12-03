@@ -1,0 +1,5 @@
+lynis_version=3.0.9
+os_name=Ubuntu
+hardening_index=74
+warning[]=AUTH-9999|Example non-patch warning|-|-|
+suggestion[]=SSH-7408|Consider hardening SSH configuration|-|-|

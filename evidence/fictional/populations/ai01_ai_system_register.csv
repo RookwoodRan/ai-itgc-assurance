@@ -1,0 +1,9 @@
+ai_id,name,purpose,owner,risk_tier,intake_approved_on,lifecycle_state,model_source,human_oversight,last_review
+AI-001,Dispute Assist,GenAI drafts chargeback dispute responses for support agents,support.lead,High,2026-02-10,Production,Third-party LLM API (Vendor A),Agent approves every draft before sending,2026-08-14
+AI-002,Fraud Triage Agent,Agent pulls transaction history and proposes account holds,riskops.lead,High,2026-04-02,Production,Third-party LLM API (Vendor A) + tools,Analyst approves every proposed hold,2026-09-03
+AI-003,Merchant Onboarding Summarizer,Summarizes KYB documents for onboarding analysts,onboarding.lead,Medium,2026-03-05,Production,Third-party LLM API (Vendor B),Analyst reviews summary against source docs,2026-07-22
+AI-004,Engineering Code Assistant,IDE coding assistant for engineering,eng.director,Medium,2026-01-20,Production,Vendor SaaS,Code review required before merge,2026-07-30
+AI-005,Policy Q&A,RAG chatbot over internal policies,grc.lead,Low,2026-05-12,Pilot,Third-party LLM API (Vendor B),Answers cite source policy; not authoritative,2026-08-01
+AI-006,Meeting Notes,Vendor AI feature in video conferencing,it.director,Low,2026-02-28,Production,Vendor SaaS feature,Organizer reviews notes before sharing,2026-06-18
+AI-007,Chargeback Forecast Model,ML model forecasting monthly chargeback volume,finance.lead,Medium,2026-01-15,Production,In-house ML model,Forecast reviewed by finance before use,2026-07-09
+AI-008,KYC OCR Pilot,Document OCR pilot for KYC,onboarding.lead,Medium,2025-10-01,Retired,Vendor SaaS,n/a (retired),2026-03-31
