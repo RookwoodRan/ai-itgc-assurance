@@ -1,0 +1,25 @@
+{
+  "evidence": {
+    "lynis_report": "lynis-report.dat",
+    "apt_capture": "apt_upgradable_raw.txt"
+  },
+  "scan_times": {
+    "lynis_start": "2026-12-03 10:49:52",
+    "lynis_end": "2026-12-03 10:50:13",
+    "apt_captured_at_utc": "2026-12-03T15:50:14+00:00",
+    "note": "Lynis times are local to the scanned host; the apt capture time is UTC."
+  },
+  "totals_as_reported": {
+    "lynis_vulnerable_entries": 83,
+    "apt_pending_security": 87
+  },
+  "package_level": {
+    "lynis_unique_packages": 83,
+    "both": 83,
+    "lynis_only": 0,
+    "apt_only": 4,
+    "lynis_duplicate_entries": {}
+  },
+  "how_the_totals_break_down": "Lynis 83 = 83 both + 0 Lynis-only + 0 duplicate entries; apt 87 = 83 both + 4 apt-only.",
+  "apt_pending_non_security": 22
+}
