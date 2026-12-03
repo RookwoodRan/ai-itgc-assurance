@@ -1,6 +1,6 @@
 # AI and IT Control Assurance Workbook
 
-A control-testing workbook for a fictional payments company (Solidian Pay): 10 IT general controls plus 3 AI governance controls, with repeatable procedures, seeded sampling, row-level pass/fail logic, two automated tests run against a Linux VM I own, and a findings log with two exceptions written up and escalated the way an assurance analyst would.
+The following is a control-testing workbook for a fictional payments company (Solidian Pay): 10 IT general controls plus 3 AI governance controls, with repeatable procedures, seeded sampling, row-level pass/fail logic, two automated tests run against a Linux VM I own, and a findings log with two exceptions written up and escalated the way an assurance analyst would.
 
 Built for **GRC Engineering Club, Get Hired Month, Project 1**, and pointed at the role below.
 
@@ -79,12 +79,13 @@ python scripts/build_workbook.py      # rebuild the workbook from scratch
 
 ## What I would do differently in production
 
-- **Discovery is the control, not the register.** A register is only as good as what feeds it. In production I would pull AI signals continuously (egress to model endpoints, AI keys in the secrets manager, OAuth consents, SaaS AI features switched on by vendors, model endpoints in the ML platform) and alert on any signal without a register match, rather than reconciling quarterly.
+- **Discovery is the control, not the register.** Ultimately, a register is only as good as what feeds it. In production I would pull AI signals continuously (egress to model endpoints, AI keys in the secrets manager, OAuth consents, SaaS AI features switched on by vendors, model endpoints in the ML platform) and alert on any signal without a register match, as opposed to reconciling quarterly. That would be the automate and continuous pillars of GRC engineering exemplified in practice: the control is tested by the system every day, not by a person once a quarter.
 - **Agent permissions need runtime evidence, not just scope names.** AI-02 reads scopes from configuration. For agents I would also test what the agent actually did against its declared scope, using tool-call logs, because "holds:propose" only means something if nothing executes without the approval gate.
-- **Evaluation evidence needs its own review.** AI-03 checks that an evaluation ran and passed. A real assessment also asks whether the eval suite covers the threats in the system's threat model (MITRE ATLAS techniques, OWASP LLM risks such as prompt injection and excessive agency) and whether its thresholds changed between runs.
-- **Population completeness first.** Reconcile every population to its source before sampling. A perfect test on an incomplete population proves nothing.
+- **Evaluation evidence needs its own review.** AI-03 checks that an evaluation ran and passed. A real assessment would also ask whether the eval suite covers the threats in the system's threat model (MITRE ATLAS techniques, OWASP LLM risks such as prompt injection and excessive agency) and whether its thresholds changed between runs.
+- **Population completeness first.** Reconcile every population to its source before sampling. A perfect test on an incomplete population doesn't really prove anything.
 - **Patch SLA by age, and a fleet, not one VM.** Measure days since fix release against a severity SLA with a vulnerability scanner, run checks across every in-scope host, and use CIS-CAT or OpenSCAP instead of my hand-picked 12 checks.
 - **Evidence in append-only storage,** with who ran each test, rather than a git repo the tester controls.
+- **Independent review.** In a real engagement every conclusion would have to be reviewed by someone other than the tester. This is a solo project, so the Reviewer column is intentionally blank. (I thought about being funny and labeling the reviewer "un-rani" but ultimately decided to just leave it blank and let the spirit of segregation-of-duties win.)
 
 ## What this does not show
 
@@ -92,7 +93,14 @@ Being clear about scope is part of the job. This repo does not include a threat 
 
 ## What I learned
 
-<!-- Draft. Rewrite after the VM run, using what actually happened. -->
+- **The status message and the evidence disagreed.** The VM's login banner said "0 updates can be applied." The patch check, after refreshing package lists, found 87 pending security updates. A dashboard that reports from stale data is not evidence; the test has to refresh its own inputs.
+- **Two tools, two numbers.** Lynis flagged 83 vulnerable packages; apt listed 87 pending security upgrades. Neither number is wrong; they count differently. An auditor records the gap and explains it instead of quoting whichever number looks better. That is why the patch rule needs both sources.
+- **"Fully patched" depends on the vendor's rollout.** After upgrading, two packages were still held back by Ubuntu's phased updates. They were not security updates, so the control passed, but it showed me that "no pending updates" depends on vendor timing as well as on whether you patched.
+- **Passing a control is not the same as being well hardened.** Both automated controls passed on retest, but the Lynis hardening index only moved from 60 to 67 against a target of 70. That is why I report the index as a KPI and keep it out of the pass rule: one number hides what actually failed.
+- **A stock image fails CIS on day one.** Default Ubuntu failed the SSH and password-aging checks out of the box. Hardening is not a default state; it is a control someone has to operate and someone else has to test.
+- **Test the effective configuration, not the file.** `sshd -T` shows the values the daemon actually uses after defaults and drop-in files are applied.
+- **Writing the pass/fail rule is the hard part.** Turning "access is removed timely" into a formula forced decisions a narrative procedure lets you skip: business or calendar days, which date counts as the start, what the SLA actually is.
+- **The tester's job ends at a decision-ready escalation.** For the unregistered AI app, laying out options and the questions that decide between them was more useful than recommending removal, and it keeps risk acceptance with the risk owner.
 
 - **Writing the pass/fail rule is the hard part.** Turning "credentials are rotated" into "test date minus last rotation is 90 days or less, and the field cannot be blank" forces decisions a narrative procedure lets you skip.
 - **Unregistered AI shows up in places nobody calls AI.** The planted exception lives in an SSO consent screen, not a model endpoint. Reconciling several independent sources is what caught it; any single source would have missed something.
